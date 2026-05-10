@@ -1,73 +1,56 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### **README.md**
 
-Currently, two official plugins are available:
+# Shop Explorer 🛍️
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Shop Explorer** adalah aplikasi e-commerce modern yang dibangun menggunakan **React 19**, **Zustand**, dan **TanStack Query**. Aplikasi ini memungkinkan pengguna untuk menjelajahi produk dari Platzi Fake Store API, melihat detail produk, serta mengelola keranjang belanja dengan sinkronisasi state yang persisten.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Setup Instructions
 
-## Expanding the ESLint configuration
+Ikuti langkah-langkah di bawah ini untuk menjalankan project di mesin lokal Anda:
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. **Clone Repository**
+```bash
+git clone https://github.com/username/shop-explorer.git
+cd shop-explorer
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+2. **Install Dependencies**
+```bash
+npm install
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
+
+
+3. **Setup Environment**
+Pastikan Anda memiliki koneksi internet karena aplikasi ini menggunakan [Platzi Fake Store API](https://fakeapi.platzi.com/).
+4. **Run Development Server**
+```bash
+npm run dev
+
+```
+
+
+Buka `http://localhost:5173` di browser Anda.
+5. **Build for Production**
+```bash
+npm run build
+
+```
+
+
+
+---
+
+## 🛠️ Tech Stack
+
+* **Core:** React 19 (RC), TypeScript, Vite.
+* **State Management:** Zustand (Client-side state & Persistence).
+* **Data Fetching:** TanStack Query v5 (Server-state management & Caching).
+* **Styling:** Tailwind CSS v4 (PostCSS integration).
+* **Routing:** React Router v7.
+* **Icons:** Lucide React.
