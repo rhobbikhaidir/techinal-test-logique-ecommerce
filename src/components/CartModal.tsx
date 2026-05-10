@@ -17,7 +17,7 @@ export const CartModal = () => {
           <h2 className="text-xl font-bold flex items-center gap-2">
             <ShoppingBag className="text-blue-600" /> Your Cart
           </h2>
-          <button onClick={() => setModalOpen(false)} className="p-2 hover:bg-gray-200 rounded-full transition">
+          <button onClick={() => setModalOpen(false)} className="p-2 hover:bg-gray-200 rounded-full transition cursor-pointer">
             <X size={24} />
           </button>
         </div>
@@ -36,11 +36,11 @@ export const CartModal = () => {
                   <p className="text-blue-600 font-bold">${item.price}</p>
                   <div className="flex items-center gap-3 mt-2">
                     <div className="flex items-center border rounded-lg overflow-hidden">
-                      <button onClick={() => updateQuantity(item.id, -1)} className="px-2 py-1 hover:bg-gray-100"><Minus size={14}/></button>
+                      <button onClick={() => updateQuantity(item.id, -1)} className="px-2 py-1 hover:bg-gray-100 cursor-pointer"><Minus size={14}/></button>
                       <span className="px-3 py-1 bg-gray-50 text-sm font-medium">{item.quantity}</span>
-                      <button onClick={() => updateQuantity(item.id, 1)} className="px-2 py-1 hover:bg-gray-100"><Plus size={14}/></button>
+                      <button onClick={() => updateQuantity(item.id, 1)} className="px-2 py-1 hover:bg-gray-100 cursor-pointer"><Plus size={14}/></button>
                     </div>
-                    <button onClick={() => removeFromCart(item.id)} className="text-red-400 hover:text-red-600 ml-auto">
+                    <button onClick={() => removeFromCart(item.id)} className="text-red-400 hover:text-red-600 ml-auto cursor-pointer " >
                       <Trash2 size={18} />
                     </button>
                   </div>
@@ -55,9 +55,6 @@ export const CartModal = () => {
             <span>Total Amount</span>
             <span className="text-blue-600">${subtotal.toLocaleString()}</span>
           </div>
-          <button className="w-full bg-blue-600 text-white py-4 rounded-xl font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-100">
-            Checkout Now
-          </button>
         </div>
       </div>
     </div>
